@@ -34,7 +34,7 @@ ariadne = "0.5.1"
 clap = { version = "4.4.6", features = ["derive"], optional = true }
 env_logger = { version = "0.11", optional = true }
 unicode-ident = "1.0.18"
-inetnum = "0.1.0"
+inetnum = { git = "https://github.com/FastNetMon/inetnum.git", tag = "v0.1.1" }
 log = "0.4"
 roto-macros = { workspace = true }
 symbol_table = { version = "0.4.0", features = ["global"] }
@@ -71,7 +71,7 @@ license = "BSD-3-Clause"
 rust-version = "1.84"
 description = "strongly-typed, compiled language for Rotonda"
 documentation = "https://docs.rs/roto/"
-repository = "https://github.com/NLnetLabs/roto/"
+repository = "https://github.com/FastNetMon/roto/"
 homepage = "https://www.nlnetlabs.nl/projects/routing/rotonda/"
 keywords = ["routing", "bgp"]
 categories = ["network-programming"]
