@@ -1,13 +1,14 @@
 # Roto
 
-**This project has [moved to Codeberg](https://codeberg.org/NLnetLabs/roto).**
+This is the FastNetMon fork of Roto. Please open issues and pull requests
+in [this repository](https://github.com/FastNetMon/roto).
 
-This repository is a mirror of the Codeberg repository. Issues and PRs should
-be opened on Codeberg.
+Netom currently uses the `v0.7.1-fnm1` release tag, not the `main` branch.
+The tag preserves the version and FastNetMon changes used by Netom;
+changes on `main` do not automatically update that dependency.
 
 ## Links
 
-- [Manual](https://docs.roto.nlnetlabs.nl)
-- [Forum](https://community.nlnetlabs.nl/c/roto/7)
-- [Repository](https://codeberg.org/NLnetLabs/roto)
+- [Netom](https://github.com/FastNetMon/netom)
+- [Netom's pinned Roto release](https://github.com/FastNetMon/roto/tree/v0.7.1-fnm1)
 - [docs.rs](https://docs.rs/roto)
