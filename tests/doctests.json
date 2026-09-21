@@ -229,7 +229,7 @@
         "lang": "roto",
         "code": "let x = Some(10);\nmatch x {\n    None => print(\"x is None\"),\n    Some(i) => {\n        print(\"x is Some\");\n        print(f\"x is {i}\");\n    }\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 678,
+        "line": 677,
         "testoutput": "",
         "mode": "check"
     },
@@ -238,7 +238,7 @@
         "lang": "roto",
         "code": "let i = 0;\nwhile i < 10 {\n    i = i + 1;\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 702,
+        "line": 701,
         "testoutput": "",
         "mode": "check"
     },
@@ -247,7 +247,7 @@
         "lang": "roto",
         "code": "let total = 0;\nfor x in [1, 2, 3, 4] {\n    total = total + x;\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 719,
+        "line": 718,
         "testoutput": "",
         "mode": "check"
     },
@@ -256,7 +256,7 @@
         "lang": "roto",
         "code": "fn add_one(x: u64) -> u64 {\n    x + 1\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 739,
+        "line": 738,
         "testoutput": "",
         "mode": "check"
     },
@@ -265,7 +265,7 @@
         "lang": "roto",
         "code": "fn add_one(x: u64) -> u64 {\n    return x + 1;\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 757,
+        "line": 756,
         "testoutput": "",
         "mode": "check"
     },
@@ -274,7 +274,7 @@
         "lang": "roto",
         "code": "fn subtract_one(x: u64) -> u64 {\n    if x == 0 {\n        return 0;\n    }\n    x - 1\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 766,
+        "line": 765,
         "testoutput": "",
         "mode": "check"
     },
@@ -283,7 +283,7 @@
         "lang": "roto",
         "code": "filtermap reject_zeros(input: IpAddr) {\n    let zeros = 0.0.0.0;\n    if input == zeros {\n        reject\n    } else {\n        accept\n    }\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 815,
+        "line": 814,
         "testoutput": "",
         "mode": "check"
     },
@@ -292,7 +292,7 @@
         "lang": "roto",
         "code": "filtermap small_enough(x: i32) {\n    if x < 10 {\n        accept x\n    } else {\n        reject \"value was too big!\"\n    }\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 828,
+        "line": 827,
         "testoutput": "",
         "mode": "check"
     },
@@ -301,7 +301,7 @@
         "lang": "roto",
         "code": "fn small_enough(x: i32) -> Verdict[i32, String] {\n    if x < 10 {\n        return Verdict.Accept(x)\n    } else {\n        return Verdict.Reject(\"value was too big!\")\n    }\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 840,
+        "line": 839,
         "testoutput": "",
         "mode": "check"
     },
@@ -310,7 +310,7 @@
         "lang": "roto",
         "code": "fn add(x: u32, y: u32) -> u32 {\n    x + y\n}\n\ntest test_add_function {\n    if add(10, 20) == 30 {\n        accept\n    } else {\n        reject\n    }\n}\n",
         "source": "source/reference/language_reference.md",
-        "line": 866,
+        "line": 865,
         "testoutput": "",
         "mode": "check"
     },
@@ -319,7 +319,7 @@
         "lang": "roto",
         "code": "const FOO: u32 = 10;\n",
         "source": "source/reference/language_reference.md",
-        "line": 892,
+        "line": 891,
         "testoutput": "",
         "mode": "check"
     },
@@ -328,7 +328,7 @@
         "lang": "roto",
         "code": "const FOO: u32 = BAR;\nconst BAR: u32 = FOO;\n",
         "source": "source/reference/language_reference.md",
-        "line": 913,
+        "line": 912,
         "testoutput": "",
         "mode": "error"
     },
