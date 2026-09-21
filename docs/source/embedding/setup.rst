@@ -29,12 +29,11 @@ Adding the roto crate
 ---------------------
 
 To use Roto in your Rust application, you need to depend on the ``roto`` crate.
-This crate is available on `crates.io <https://crates.io>`_. So you can simply
-add it to your ``Cargo.toml`` or add it using
+Use the FastNetMon Git source in your ``Cargo.toml`` or add it using
 
 .. code-block:: console
 
-    $ cargo add roto
+    $ cargo add roto --git https://github.com/FastNetMon/roto.git --tag v0.7.1-fnm2
 
 Now you're all set up to get started!
 

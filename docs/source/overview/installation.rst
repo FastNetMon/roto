@@ -13,14 +13,12 @@ The standalone compiler can be installed using cargo:
 
 .. code-block:: console
 
-  cargo install --locked roto
+  cargo install --git https://github.com/FastNetMon/roto.git --tag v0.7.1-fnm2 roto
 
 Editor support
 --------------
 
-A tree-sitter grammar for Roto is available in the `tree-sitter-roto repository
-<https://github.com/NLnetLabs/tree-sitter-roto>`__. If your editor supports tree-sitter
-you can install it from that repository.
+Third-party editor grammars are optional and are not maintained by this fork.
 
 Here is the relevant documentation on adding a new language for a few common editors:
 

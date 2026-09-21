@@ -7,15 +7,14 @@ Roto
    between 0.x versions.
 
    For more information
-   on upcoming features and changes see the `issue tracker <https://github.com/
-   NLnetLabs/roto/issues>`__.
+   on upcoming features and changes see the `issue tracker <https://github.com/FastNetMon/roto/issues>`__.
 
 Roto is an embedded scripting language for Rust applications that is fast, safe
 and easy to use.
 
-The language is primarily used by `Rotonda
-<https://github.com/NLnetLabs/rotonda>`__, the composable, programmable routing
-BGP engine. It is made to integrate especially well with Rotonda, so that
+The language is primarily used by `Netom
+<https://github.com/FastNetMon/netom>`__, the composable, programmable routing
+BGP engine. It is made to integrate especially well with Netom, so that
 writing filters is as simple as possible. In addition, Roto can be easily
 embedded into any Rust application for general purpose scripting.
 
@@ -54,7 +53,7 @@ Contributing
 ------------
 
 If you have comments, proposed changes, or would like to contribute, please open
-an issue in the `GitHub repository <https://github.com/NLnetLabs/roto>`__. In
+an issue in the `GitHub repository <https://github.com/FastNetMon/roto>`__. In
 particular, if you would like to use the crate but it is missing functionality
 for your use case, we would love to hear from you!
 
@@ -62,15 +61,7 @@ License
 -------
 
 Roto is distributed under the terms of the BSD-3-clause license. See
-`LICENSE <https://github.com/NLnetLabs/roto/blob/main/LICENSE>`__ for details.
-
-   .. only:: html
-
-      |mastodon|
-
-      .. |mastodon| image:: https://img.shields.io/mastodon/follow/109262826617293067?domain=https%3A%2F%2Ffosstodon.org&style=social
-         :alt: Mastodon
-         :target: https://fosstodon.org/@nlnetlabs
+`LICENSE <https://github.com/FastNetMon/roto/blob/main/LICENSE>`__ for details.
 
 .. toctree::
    :maxdepth: 2

@@ -34,7 +34,7 @@ ariadne = "0.5.1"
 clap = { version = "4.4.6", features = ["derive"], optional = true }
 env_logger = { version = "0.11", optional = true }
 unicode-ident = "1.0.18"
-inetnum = { git = "https://github.com/FastNetMon/inetnum.git", tag = "v0.1.1" }
+inetnum = { git = "https://github.com/FastNetMon/inetnum.git", tag = "v0.1.1-fnm1" }
 log = "0.4"
 roto-macros = { workspace = true }
 symbol_table = { version = "0.4.0", features = ["global"] }
@@ -51,7 +51,7 @@ features = ["disas"]
 [dev-dependencies]
 bytes = "1"
 insta = { version = "1.43.1", features = ["glob"] }
-routecore = { version = "0.5", features = ["bgp", "bmp", "serde"] }
+routecore = { git = "https://github.com/FastNetMon/routecore.git", tag = "v0.5.2-fnm1", features = ["bgp", "bmp", "serde"] }
 tabled = { version = "0.18.0", default-features = false, features = ["std"] }
 
 [profile.profiling]
@@ -70,9 +70,9 @@ authors = ["NLnet Labs <routing-team@nlnetlabs.nl>"]
 license = "BSD-3-Clause"
 rust-version = "1.84"
 description = "strongly-typed, compiled language for Rotonda"
-documentation = "https://docs.rs/roto/"
+documentation = "https://github.com/FastNetMon/roto"
 repository = "https://github.com/FastNetMon/roto/"
-homepage = "https://www.nlnetlabs.nl/projects/routing/rotonda/"
+homepage = "https://github.com/FastNetMon/roto"
 keywords = ["routing", "bgp"]
 categories = ["network-programming"]
 readme = "README.md"
