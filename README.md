@@ -1,17 +1,14 @@
 Roto
 ====
 
-[![CI](https://codeberg.org/NLnetLabs/roto/actions/workflows/ci.yml/badge.svg?branch=main&event=push)](https://codeberg.org/NLnetLabs/roto/actions?query=workflow%3Aci)
-[![Documentation Status](https://img.shields.io/readthedocs/roto/latest?label=manual)](https://roto.docs.nlnetlabs.nl/)
-[![docs.rs](https://img.shields.io/docsrs/roto?label=docs.rs)](https://docs.rs/roto)
-[![Discuss on Discourse](https://img.shields.io/badge/Discourse-NLnet_Labs-orange?logo=Discourse)](https://community.nlnetlabs.nl/)
-[![Mastodon Follow](https://img.shields.io/mastodon/follow/114692612288811644?domain=social.nlnetlabs.nl&style=social)](https://social.nlnetlabs.nl/@nlnetlabs)
+This is the FastNetMon Inc maintained fork of NLnet Labs Roto.
+Netom uses the `v0.7.1-fnm2` release line; `main` tracks newer compiler development.
 
 Roto is an embedded scripting language for Rust applications that is fast, safe
 and easy to use.
 
-The language is primarily used by [Rotonda], the composable, programmable
-routing BGP engine. It is made to integrate especially well with Rotonda, so
+The language is primarily used by [Netom], the composable, programmable
+routing BGP engine. It is made to integrate especially well with Netom, so
 that writing filters is as simple as possible. In addition, Roto can be easily
 embedded into any Rust application for general purpose scripting.
 
@@ -79,21 +76,18 @@ implementing them yet. Most limitations can be found in the issue tracker, but
 we've summarized some important missing features here.
 
 - It's not yet possible to write generic functions.
-  ([#190](https://codeberg.org/NLnetLabs/roto/issues/190))
 - Functions are not yet first-class, meaning that they cannot be passed around
-  as values. ([#122](https://codeberg.org/NLnetLabs/roto/issues/122))
+  as values.
 - Roto does not have maps/dictionaries yet.
-  ([#345](https://codeberg.org/NLnetLabs/roto/issues/345))
 
 ## Memory safety
 
 Roto fundamentally relies on unsafe code, after all, we are generating machine
 code at runtime. However, we treat every unsoundness stemming from use of Roto
 with safe Rust as a bug of high priority. Please report any issues you find to
-the [Codeberg repository].
+the [GitHub repository].
 
-We run our extensive test suite under Valgrind in CI to ensure that at least
-most common use cases are correctly implemented.
+The test suite can also be run under Valgrind to check common use cases.
 
 ## Security considerations
 
@@ -118,14 +112,14 @@ functionality that compromises the security of your application.
 ## Learn more
 
 - To learn how to use and embed Roto, you can read the [manual].
-- The API docs for the latest version are available on [docs.rs].
-- If you have questions, you can ask them on the [community forum].
+- Published upstream API docs are available on [docs.rs]; use `cargo doc --open` for this fork.
+- If you have questions, you can ask them on the [issue tracker].
 - Some examples are available in the `examples/` folder of the Roto repository.
 
 ## Contributing
 
 If you have comments, proposed changes, or would like to contribute,
-please open an thread on the [community forum]. In particular, if you
+please open an issue on the [issue tracker]. In particular, if you
 would like to use the crate but it is missing functionality for your use
 case, we would love to hear from you!
 
@@ -137,10 +131,10 @@ Roto is distributed under the terms of the BSD-3-clause license.
 See LICENSE for details.
 
 [cranelift]: https://cranelift.dev
-[Rotonda]: https://github.com/NlnetLabs/rotonda
-[Codeberg repository]: https://codeberg.org/NLnetLabs/roto
-[Manual]: https://roto.docs.nlnetlabs.nl/
+[Netom]: https://github.com/FastNetMon/netom
+[GitHub repository]: https://github.com/FastNetMon/roto
+[Manual]: docs/README.md
 [crate]: https://crates.io/crates/roto
 [docs.rs]: https://docs.rs/roto
-[community forum]: https://community.nlnetlabs.nl/c/roto/7
+[issue tracker]: https://github.com/FastNetMon/roto/issues
 [CONTRIBUTING.md]: ./CONTRIBUTING.md

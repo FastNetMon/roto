@@ -671,9 +671,8 @@ i.e., when it is wrapped in `{}`.
 
 The current implementation of this feature is very limited: you can only
 match against `variant` types and only match against the constructor,
-not against the contents of the constructor. See [issue
-124](https://codeberg.org/NLnetLabs/roto/issues/124) for the status of
-these limitations.
+not against the contents of the constructor. Report feature requests to the
+[FastNetMon issue tracker](https://github.com/FastNetMon/roto/issues).
 
 ```roto
 let x = Some(10);

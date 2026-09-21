@@ -2,8 +2,8 @@
 
 ## Supported Versions
 
-NLnet Labs adheres to the straightforward, semantic versioning scheme that is
-commonly used in the software industry.
+FastNetMon Inc maintains this fork of NLnet Labs Roto and follows semantic
+versioning.
 
 Support is provided in respect of the latest release, i.e. releases with the
 highest minor and patch version level. We do not backport security fixes to
@@ -16,16 +16,14 @@ In the event that, during this period, a new patch or minor version of the
 previous major version is released, then support on these versions will only be
 provided for the remainder of the one-year-period.
 
-You can find detailed information on our software support policy here:
-
-https://www.nlnetlabs.nl/support/software-support-policy/
-
 ## Reporting a Vulnerability
 
-We take security very seriously. If you have discovered a security vulnerability
-in one of our projects and you would like to report it to us, you can send an
-encrypted message to our Security Entry Point.
+If you discover a security vulnerability in this fork, report it privately to
+FastNetMon Inc support:
 
-Details are described here:
+https://fastnetmon.com/contact/
 
-https://www.nlnetlabs.nl/security-report/
+support@fastnetmon.com
+
+Include the affected version or commit and a reproducer where possible.
+Please do not disclose vulnerabilities in public issues before coordination.

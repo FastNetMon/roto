@@ -2,7 +2,8 @@
 
 This directory contains the source for Roto's manual.
 
-The manual is hosted at [roto.docs.nlnetlabs.nl](https://roto.docs.nlnetlabs.nl).
+Build the manual locally using the instructions below; this fork does not
+currently publish a hosted manual.
 
 ## Writing
 

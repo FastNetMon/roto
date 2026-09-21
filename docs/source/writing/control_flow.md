@@ -125,8 +125,7 @@ fn main() {
 
 :::{note}
 A [`while`](lang_while) loop is currently the best way to iterate over a range
-of numbers. There will be support for using [`for`](lang_for) loops with ranges
-in the future. See [this community post](https://community.nlnetlabs.nl/t/range-types-and-literals/74) for more information.
+of numbers. Range iteration with [`for`](lang_for) loops is not currently supported.
 :::
 
 :::{seealso}
